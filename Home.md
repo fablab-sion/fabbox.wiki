@@ -4,5 +4,6 @@
 
 ## Sommaire
 
-* [Liste du matériel](liste-du-materiel)
 * [Electronique](electronique)
+* [Impression 3D](impression-3d)
+* [Liste du matériel](liste-du-materiel)
