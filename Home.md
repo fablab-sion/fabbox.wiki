@@ -4,6 +4,6 @@
 
 ## Sommaire
 
+* [Liste du matériel](liste-du-materiel)
 * [Electronique](electronique)
 * [Fabrication](fabrication)
-* [Liste du matériel](liste-du-materiel)
