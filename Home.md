@@ -1,5 +1,7 @@
 **Un petit coffre fort à construire soi-même avec les moyens d'un Fablab!**
 
+La FabBox est un sympathique objet démontrant ce qu’il est possible de faire dans un Fablab.De la découpe laser à l’impression 3D en passant par un peu d’électronique, elle a été conçue pour animer  les premiers ateliers découvertes du [FabLab Sion](www.fablab-sion.ch).
+
 ![Fabbox](https://github.com/fablab-sion/fabbox/wiki/img/Fabbox.jpg)
 
 ## Sommaire
