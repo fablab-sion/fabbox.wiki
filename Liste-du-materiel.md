@@ -9,9 +9,8 @@
 
 ## Mécanique
 * MDF 6mm
-* [Vis à bois 2x12mm](https://eu.shop.bossard.com/group/fr/10353/vis-a-bois/vis-a-bois/bn-951_vis-a-bois-a-tete-ronde-a-fente?app_filter=3274288:-1:-1:-1:-1)
-* [Vis à bois 2x8mm](https://eu.shop.bossard.com/group/fr/10353/vis-a-bois/vis-a-bois/bn-951_vis-a-bois-a-tete-ronde-a-fente?app_filter=3274288:-1:-1:-1:-1)
-* [Rondelles M2](https://eu.shop.bossard.com/group/fr/10068/rondelles-elements-de-securite/rondelles/bn-713_rondelles-sans-chanfrein?app_filter=3092280:-1:-1:-1:-1)
+* 2 [Vis à bois 2x12mm](https://eu.shop.bossard.com/group/fr/10353/vis-a-bois/vis-a-bois/bn-951_vis-a-bois-a-tete-ronde-a-fente?app_filter=3274288:-1:-1:-1:-1)
+* 10 [Vis à bois 2x8mm](https://eu.shop.bossard.com/group/fr/10353/vis-a-bois/vis-a-bois/bn-951_vis-a-bois-a-tete-ronde-a-fente?app_filter=3274288:-1:-1:-1:-1)
 
 ## Electronique
 * 1 [fin de course](https://www.sparkfun.com/products/13639)
