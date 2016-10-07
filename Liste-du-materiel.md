@@ -6,6 +6,8 @@
 * Découpeuse laser
 * Imprimante 3D
 * Colle à bois
+* Tournevis plat 1
+* Tournevis étoile PH0
 
 ## Mécanique
 * MDF 6mm
