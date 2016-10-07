@@ -11,6 +11,7 @@
 * MDF 6mm
 * 2 [Vis à bois 2x12mm](https://eu.shop.bossard.com/group/fr/10353/vis-a-bois/vis-a-bois/bn-951_vis-a-bois-a-tete-ronde-a-fente?app_filter=3274288:-1:-1:-1:-1)
 * 10 [Vis à bois 2x8mm](https://eu.shop.bossard.com/group/fr/10353/vis-a-bois/vis-a-bois/bn-951_vis-a-bois-a-tete-ronde-a-fente?app_filter=3274288:-1:-1:-1:-1)
+* 1 tourillon 8mm x 24mm
 
 ## Electronique
 * 1 [Fin de course](https://www.sparkfun.com/products/13639)
