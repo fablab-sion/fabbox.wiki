@@ -25,6 +25,6 @@
 * 25 [Résistances 10k (SMD 0805)](http://ch.farnell.com/fr-CH/multicomp/mc01w0805110k/res-couche-epaisse-10k-1-0-1w/dp/2129195)
 * 1 [Porte piles AA](http://ch.farnell.com/fr-CH/keystone/2487/battery-holder-w-cover-3aa-wire/dp/4529972?ost=4529972&selectedCategoryId=&categoryNameResp=Toutes%2Bles%2Bcat%25C3%25A9gories&searchView=table&iscrfnonsku=false)
 * 3 [Piles AA](https://www.gonser.ch/fr/lot-des-24-piles-aa-de-camelion/a-4032/)
-* Fil de 4 couleurs 4x8cm 
+* 4 Fils de couleur 28 AWG x 8cm
 
 
